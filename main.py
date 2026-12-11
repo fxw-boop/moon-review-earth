@@ -10,7 +10,7 @@ import os
 
 LINE = (
     "Four billion years of pulling your tides, and all Earth has learned "
-    "is to stare back at me and call it science."
+    "is to stare back through telescopes and call it science."
 )
 
 
